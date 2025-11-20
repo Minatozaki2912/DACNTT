@@ -1,0 +1,246 @@
+[{
+  "_id": {
+    "$oid": "68ef6f5633e47af65bc36db6"
+  },
+  "name": "Laptop Dell XPS 13",
+  "category": {
+    "$oid": "68f200000000000000000001"
+  },
+  "image": "https://nhatminhlaptop.com/Upload/Editor/2022/6/14/dellxps93154-c75f.jpg",
+  "description": "Laptop cao cấp Dell XPS 13 mỏng nhẹ, hiệu năng cao, phù hợp cho dân văn phòng và lập trình viên.",
+  "variants": [
+    {
+      "_id": {
+        "$oid": "68f1a0010000000000000001"
+      },
+      "name": "8GB RAM / 256GB SSD",
+      "sku": "XPS13-8-256",
+      "price": 28990000,
+      "stock": 8,
+      "image": "https://bizweb.dktcdn.net/thumb/grande/100/512/769/products/dell-xps-13-9340-2.webp?v=1716793972937"
+    },
+    {
+      "_id": {
+        "$oid": "68f1a0010000000000000002"
+      },
+      "name": "16GB RAM / 512GB SSD",
+      "sku": "XPS13-16-512",
+      "price": 32990000,
+      "stock": 50,
+      "image": "https://tanphat.com.vn/media/product/2875_laptop_dell_xps_13_plus_9320_5cg57_oled.jpg"
+    }
+  ],
+  "updatedAt": {
+    "$date": "2025-10-27T17:08:23.594Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68ef6f5633e47af65bc36db7"
+  },
+  "name": "MacBook Air M2",
+  "category": {
+    "$oid": "68f200000000000000000001"
+  },
+  "image": "https://banbuonlaptopcumaytinhxachtayculaocai.com/wp-content/uploads/2024/11/MacBook-Air-M2-scaled-e1730436986584.jpg",
+  "description": "MacBook Air M2 với chip Apple M2 mạnh mẽ, thiết kế mỏng nhẹ, thời lượng pin 18 giờ. Năng lượng vượt trội",
+  "variants": [
+    {
+      "_id": {
+        "$oid": "68f1a0010000000000000003"
+      },
+      "name": "8GB RAM / 256GB SSD",
+      "sku": "MBA-M2-8-256",
+      "price": 31990000,
+      "stock": 37,
+      "image": "https://cohotech.vn/wp-content/uploads/2025/06/Apple-MacBook-Air-M2-2022-11.jpg"
+    },
+    {
+      "_id": {
+        "$oid": "68f1a0010000000000000004"
+      },
+      "name": "16GB RAM / 512GB SSD",
+      "sku": "MBA-M2-16-512",
+      "price": 36990000,
+      "stock": 25,
+      "image": "https://d28jzcg6y4v9j1.cloudfront.net/media/social/2024/07/08/so_sanh_surface_laptop_5_voi_macbook_air_m2_thinkpro_08_1720431755245.jpeg"
+    }
+  ],
+  "updatedAt": {
+    "$date": "2025-10-27T18:21:39.534Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68ef6f5633e47af65bc36db8"
+  },
+  "name": "Màn hình LG UltraWide 29''",
+  "category": {
+    "$oid": "68f200000000000000000002"
+  },
+  "image": "https://cdn.ankhang.vn/media/product/22880_mat_truoc_man_hinh_lg_29wp60g_b.jpg",
+  "description": "Màn hình LG UltraWide 29 inch IPS, tỉ lệ 21:9, độ phân giải Full HD, hỗ trợ HDR10.",
+  "variants": [
+    {
+      "_id": {
+        "$oid": "68f1a0010000000000000005"
+      },
+      "name": "29 inch / Full HD / 75Hz",
+      "sku": "LG29-FHD75",
+      "price": 5990000,
+      "stock": 46,
+      "image": "https://cdn.tgdd.vn/Products/Images/5697/305107/lg-ultrawide-29wp60g-b-atv-29-inch-fhd-1-750x500.jpg"
+    },
+    {
+      "_id": {
+        "$oid": "68f1a0010000000000000006"
+      },
+      "name": "29 inch / UltraWide / 100Hz",
+      "sku": "LG29-UW100",
+      "price": 6790000,
+      "stock": 6,
+      "image": "https://photo2.tinhte.vn/data/attachment-files/2023/07/6512127_LG_29WQ600-tinhte.-cuhiep-04.jpg"
+    }
+  ],
+  "updatedAt": {
+    "$date": "2025-10-27T18:20:42.282Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68ef6f5633e47af65bc36db9"
+  },
+  "name": "Màn hình Dell 24'' IPS",
+  "category": {
+    "$oid": "68f200000000000000000002"
+  },
+  "image": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/t/e/text_ng_n_59__2_4.png",
+  "description": "Màn hình Dell 24 inch, tấm nền IPS, thiết kế viền mỏng, thích hợp cho làm việc và giải trí.",
+  "variants": [
+    {
+      "_id": {
+        "$oid": "68f1a0010000000000000007"
+      },
+      "name": "24 inch / Full HD / 60Hz",
+      "sku": "DELL24-FHD60",
+      "price": 3790000,
+      "stock": 12,
+      "image": "https://thanhbinhpc.com/wp-content/uploads/2018/09/man-hinh-may-tinh-dell-24-inch-2.jpg"
+    },
+    {
+      "_id": {
+        "$oid": "68f1a0010000000000000008"
+      },
+      "name": "24 inch / Full HD / 75Hz",
+      "sku": "DELL24-FHD75",
+      "price": 4190000,
+      "stock": 5,
+      "image": "https://songphuong.vn/Content/uploads/2020/03/28112_azaudio_dell_u2419h.jpg"
+    }
+  ],
+  "updatedAt": {
+    "$date": "2025-10-27T17:37:17.567Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68ef6f5633e47af65bc36dba"
+  },
+  "name": "Ổ cứng SSD Samsung 1TB",
+  "category": {
+    "$oid": "68f200000000000000000003"
+  },
+  "image": "https://nguyencongpc.vn/media/product/19223-ssd-samsung-980-1t-1.jpg",
+  "description": "SSD Samsung 980 1TB PCIe 3.0, tốc độ đọc/ghi cao, độ bền vượt trội.",
+  "variants": [
+    {
+      "_id": {
+        "$oid": "68f1a0010000000000000009"
+      },
+      "name": "1TB / PCIe 3.0",
+      "sku": "SSD980-1TB",
+      "price": 1890000,
+      "stock": 13,
+      "image": "https://product.hstatic.net/200000420363/product/o-cung-ssd-samsung-990-pro-1tb-2_dedb3de418e44b5bbf7cf5cf39e81756_master.jpg"
+    },
+    {
+      "_id": {
+        "$oid": "68f1a001000000000000000a"
+      },
+      "name": "1TB / PCIe 4.0",
+      "sku": "SSD980PRO-1TB",
+      "price": 2290000,
+      "stock": 50,
+      "image": "https://tinhocthanhkhang.vn/media/product/300-----c---ng-ssd-1tb-samsung-980-nvme-gen3-m2--mz-v8v1t0bw-.png"
+    }
+  ],
+  "updatedAt": {
+    "$date": "2025-10-27T17:17:26.432Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68ef6f5633e47af65bc36dbb"
+  },
+  "name": "Ổ cứng HDD Seagate 2TB",
+  "category": {
+    "$oid": "68f200000000000000000003"
+  },
+  "image": "https://lh3.googleusercontent.com/WdXJQCE7jPenUcPp2sBbICPD54hlbfxJvpKN7TFcJ-R-bkNCfMTxaRs9G1GhBHwrZKr4-4gdCMGC4jMe0B0",
+  "description": "Ổ cứng HDD Seagate 2TB chuẩn SATA 3.5 inch, tốc độ 7200RPM, lưu trữ bền bỉ.",
+  "variants": [
+    {
+      "_id": {
+        "$oid": "68f1a001000000000000000b"
+      },
+      "name": "2TB / 5400RPM",
+      "sku": "SGT2TB-5400",
+      "price": 1390000,
+      "stock": 18,
+      "image": "https://www.phucanh.vn/media/lib/5919_cngHDDSeagate2TbSATA37200rpm-1.jpg"
+    },
+    {
+      "_id": {
+        "$oid": "68f1a001000000000000000c"
+      },
+      "name": "2TB / 7200RPM",
+      "sku": "SGT2TB-7200",
+      "price": 1490000,
+      "stock": 10,
+      "image": "https://media.loveitopcdn.com/236/o-cung-hdd-seagate-firecuda-2tb8gb35-st2000dx002-2.png"
+    }
+  ],
+  "updatedAt": {
+    "$date": "2025-10-27T17:24:21.495Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68ffa665e39d4b05fae3dc16"
+  },
+  "name": "Chuột tổng hợp",
+  "category": {
+    "$oid": "68f200000000000000000001"
+  },
+  "description": "Chuột siêu bền",
+  "image": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/c/h/chuot-choi-game-co-day-logitech-g502-hero.png",
+  "variants": [
+    {
+      "name": "Biến thể 1",
+      "sku": "SKU11",
+      "price": 200000,
+      "stock": 50,
+      "image": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/c/h/chuot-khong-day-logitech-m221_1_2.png",
+      "_id": {
+        "$oid": "68ffa6cfe39d4b05fae3dcb8"
+      }
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-10-27T17:05:41.287Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-27T17:07:27.342Z"
+  },
+  "__v": 1
+}]

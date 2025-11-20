@@ -1,0 +1,478 @@
+[{
+  "_id": {
+    "$oid": "68ef6f5633e47af65bc36db6"
+  },
+  "name": "Laptop Dell XPS 13",
+  "category": {
+    "$oid": "68f200000000000000000001"
+  },
+  "image": "/uploads/1761819820866-387548847.jpg",
+  "description": "Laptop cao cấp Dell XPS 13 mỏng nhẹ, hiệu năng cao, phù hợp cho dân văn phòng và lập trình viên.",
+  "variants": [
+    {
+      "_id": {
+        "$oid": "68f1a0010000000000000001"
+      },
+      "name": "8GB RAM / 256GB SSD",
+      "sku": "XPS13-8-256",
+      "price": 28990000,
+      "stock": 8,
+      "image": "/uploads/1761819836928-355734997.webp"
+    },
+    {
+      "_id": {
+        "$oid": "68f1a0010000000000000002"
+      },
+      "name": "16GB RAM / 512GB SSD",
+      "sku": "XPS13-16-512",
+      "price": 32990000,
+      "stock": 49,
+      "image": "/uploads/1761819844261-864325034.jpg"
+    }
+  ],
+  "updatedAt": {
+    "$date": "2025-11-02T10:45:13.129Z"
+  },
+  "__v": 1,
+  "effectivePrice": 28990000,
+  "images": [],
+  "price": 0,
+  "ratingAverage": 0,
+  "ratingCount": 0,
+  "reviews": [],
+  "tags": []
+},
+{
+  "_id": {
+    "$oid": "68ef6f5633e47af65bc36db7"
+  },
+  "name": "MacBook Air M2",
+  "category": {
+    "$oid": "68f200000000000000000001"
+  },
+  "image": "/uploads/1761820837073-868121427.webp",
+  "description": "MacBook Air M2 với chip Apple M2 mạnh mẽ, thiết kế mỏng nhẹ, thời lượng pin 18 giờ. Năng lượng vượt trội",
+  "variants": [
+    {
+      "_id": {
+        "$oid": "68f1a0010000000000000003"
+      },
+      "name": "8GB RAM / 256GB SSD",
+      "sku": "MBA-M2-8-256",
+      "price": 31990000,
+      "stock": 37,
+      "image": "/uploads/1761820860091-618393256.jpg"
+    },
+    {
+      "_id": {
+        "$oid": "68f1a0010000000000000004"
+      },
+      "name": "16GB RAM / 512GB SSD",
+      "sku": "MBA-M2-16-512",
+      "price": 36990000,
+      "stock": 24,
+      "image": "/uploads/1761820870877-984075634.jpeg"
+    }
+  ],
+  "updatedAt": {
+    "$date": "2025-11-02T10:45:13.136Z"
+  },
+  "__v": 2,
+  "images": [],
+  "tags": [],
+  "effectivePrice": 31990000,
+  "price": 0,
+  "ratingAverage": 0,
+  "ratingCount": 0,
+  "reviews": []
+},
+{
+  "_id": {
+    "$oid": "68ef6f5633e47af65bc36db8"
+  },
+  "name": "Màn hình LG UltraWide 29''",
+  "category": {
+    "$oid": "68f200000000000000000002"
+  },
+  "image": "/uploads/1761820912592-968564340.jpg",
+  "description": "Màn hình LG UltraWide 29 inch IPS, tỉ lệ 21:9, độ phân giải Full HD, hỗ trợ HDR10.",
+  "variants": [
+    {
+      "_id": {
+        "$oid": "68f1a0010000000000000005"
+      },
+      "name": "29 inch / Full HD / 75Hz",
+      "sku": "LG29-FHD75",
+      "price": 5990000,
+      "stock": 43,
+      "image": "/uploads/1761820923766-919199217.jpg"
+    },
+    {
+      "_id": {
+        "$oid": "68f1a0010000000000000006"
+      },
+      "name": "29 inch / UltraWide / 100Hz",
+      "sku": "LG29-UW100",
+      "price": 6790000,
+      "stock": 6,
+      "image": "/uploads/1761820935015-370286853.jpg"
+    }
+  ],
+  "updatedAt": {
+    "$date": "2025-11-04T13:58:16.039Z"
+  },
+  "__v": 2,
+  "effectivePrice": 5990000,
+  "images": [],
+  "price": 0,
+  "ratingAverage": 5,
+  "ratingCount": 1,
+  "reviews": [
+    {
+      "name": "Hồng Phúc",
+      "rating": 5,
+      "comment": "Màn hình quá đẹp",
+      "_id": {
+        "$oid": "690a06788b99a9f24d941640"
+      },
+      "createdAt": {
+        "$date": "2025-11-04T13:58:16.035Z"
+      }
+    }
+  ],
+  "tags": []
+},
+{
+  "_id": {
+    "$oid": "68ef6f5633e47af65bc36db9"
+  },
+  "name": "Màn hình Dell 24'' IPS",
+  "category": {
+    "$oid": "68f200000000000000000002"
+  },
+  "image": "/uploads/1761821110106-25778352.webp",
+  "description": "Màn hình Dell 24 inch, tấm nền IPS, thiết kế viền mỏng, thích hợp cho làm việc và giải trí.",
+  "variants": [
+    {
+      "_id": {
+        "$oid": "68f1a0010000000000000007"
+      },
+      "name": "24 inch / Full HD / 60Hz",
+      "sku": "DELL24-FHD60",
+      "price": 3790000,
+      "stock": 50,
+      "image": "/uploads/1761821005008-781387549.jpg"
+    },
+    {
+      "_id": {
+        "$oid": "68f1a0010000000000000008"
+      },
+      "name": "24 inch / Full HD / 75Hz",
+      "sku": "DELL24-FHD75",
+      "price": 4190000,
+      "stock": 100,
+      "image": "/uploads/1761821044432-701301006.jpg"
+    }
+  ],
+  "updatedAt": {
+    "$date": "2025-11-02T10:45:13.148Z"
+  },
+  "__v": 1,
+  "effectivePrice": 3790000,
+  "images": [],
+  "price": 0,
+  "ratingAverage": 0,
+  "ratingCount": 0,
+  "reviews": [],
+  "tags": []
+},
+{
+  "_id": {
+    "$oid": "68ef6f5633e47af65bc36dba"
+  },
+  "name": "Ổ cứng SSD Samsung 1TB",
+  "category": {
+    "$oid": "68f200000000000000000003"
+  },
+  "image": "/uploads/1761821312157-362488677.jpg",
+  "description": "SSD Samsung 980 1TB PCIe 3.0, tốc độ đọc/ghi cao, độ bền vượt trội.",
+  "variants": [
+    {
+      "_id": {
+        "$oid": "68f1a0010000000000000009"
+      },
+      "name": "1TB / PCIe 3.0",
+      "sku": "SSD980-1TB",
+      "price": 1890000,
+      "stock": 12,
+      "image": "/uploads/1761821324601-739928857.jpg"
+    },
+    {
+      "_id": {
+        "$oid": "68f1a001000000000000000a"
+      },
+      "name": "1TB / PCIe 4.0",
+      "sku": "SSD980PRO-1TB",
+      "price": 2290000,
+      "stock": 49,
+      "image": "/uploads/1761821331838-838576342.webp"
+    }
+  ],
+  "updatedAt": {
+    "$date": "2025-11-02T10:45:13.151Z"
+  },
+  "__v": 1,
+  "effectivePrice": 1890000,
+  "images": [],
+  "price": 0,
+  "ratingAverage": 0,
+  "ratingCount": 0,
+  "reviews": [],
+  "tags": []
+},
+{
+  "_id": {
+    "$oid": "68ef6f5633e47af65bc36dbb"
+  },
+  "name": "Ổ cứng HDD Seagate 2TB",
+  "category": {
+    "$oid": "68f200000000000000000003"
+  },
+  "image": "/uploads/1761821346611-980849572.jpg",
+  "description": "Ổ cứng HDD Seagate 2TB chuẩn SATA 3.5 inch, tốc độ 7200RPM, lưu trữ bền bỉ.",
+  "variants": [
+    {
+      "_id": {
+        "$oid": "68f1a001000000000000000b"
+      },
+      "name": "2TB / 5400RPM",
+      "sku": "SGT2TB-5400",
+      "price": 1390000,
+      "stock": 18,
+      "image": "/uploads/1761821357605-659291806.jpeg"
+    },
+    {
+      "_id": {
+        "$oid": "68f1a001000000000000000c"
+      },
+      "name": "2TB / 7200RPM",
+      "sku": "SGT2TB-7200",
+      "price": 1490000,
+      "stock": 50,
+      "image": "/uploads/1761821369008-861394234.jpg"
+    }
+  ],
+  "updatedAt": {
+    "$date": "2025-11-02T10:45:13.153Z"
+  },
+  "__v": 1,
+  "effectivePrice": 1390000,
+  "images": [],
+  "price": 0,
+  "ratingAverage": 0,
+  "ratingCount": 0,
+  "reviews": [],
+  "tags": []
+},
+{
+  "_id": {
+    "$oid": "690710746335017ca8a59fb6"
+  },
+  "name": "Laptop gaming Acer Predator Helios PHN16 73 757W",
+  "category": {
+    "$oid": "68f200000000000000000001"
+  },
+  "description": "Laptop Acer\r\n",
+  "image": "/uploads/1762070644512-558319928.png",
+  "images": [],
+  "tags": [],
+  "variants": [],
+  "createdAt": {
+    "$date": "2025-11-02T08:04:04.514Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-02T10:45:13.155Z"
+  },
+  "__v": 1,
+  "effectivePrice": 0,
+  "price": 0,
+  "ratingAverage": 0,
+  "ratingCount": 0,
+  "reviews": []
+},
+{
+  "_id": {
+    "$oid": "6907120c6335017ca8a5a0ac"
+  },
+  "name": "Laptop gaming Acer Nitro V 15 ANV15 41 R2UP",
+  "category": {
+    "$oid": "68f200000000000000000001"
+  },
+  "description": "Laptop Acer \r\n",
+  "image": "/uploads/1762071052876-901359369.png",
+  "images": [],
+  "tags": [],
+  "variants": [
+    {
+      "name": "Laptop gaming Acer Nitro V 15",
+      "sku": "16GB",
+      "price": 500000000,
+      "stock": 1,
+      "image": "/uploads/1762071939513-304380402.png",
+      "_id": {
+        "$oid": "690715836335017ca8a5a5c0"
+      }
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-11-02T08:10:52.879Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-02T10:45:13.158Z"
+  },
+  "__v": 2,
+  "effectivePrice": 500000000,
+  "price": 0,
+  "ratingAverage": 0,
+  "ratingCount": 0,
+  "reviews": []
+},
+{
+  "_id": {
+    "$oid": "690713216335017ca8a5a2e9"
+  },
+  "name": "aa",
+  "category": {
+    "$oid": "68f200000000000000000001"
+  },
+  "description": "a",
+  "image": "/uploads/1762071329481-372588303.png",
+  "images": [],
+  "tags": [],
+  "variants": [],
+  "createdAt": {
+    "$date": "2025-11-02T08:15:29.483Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-02T10:45:13.160Z"
+  },
+  "__v": 1,
+  "effectivePrice": 0,
+  "price": 0,
+  "ratingAverage": 0,
+  "ratingCount": 0,
+  "reviews": []
+},
+{
+  "_id": {
+    "$oid": "6907145f6335017ca8a5a4ba"
+  },
+  "name": "a",
+  "category": {
+    "$oid": "68f200000000000000000001"
+  },
+  "description": "a",
+  "image": "/uploads/1762071647676-804412181.png",
+  "images": [],
+  "tags": [],
+  "variants": [],
+  "createdAt": {
+    "$date": "2025-11-02T08:20:47.678Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-02T10:45:13.164Z"
+  },
+  "__v": 1,
+  "effectivePrice": 0,
+  "price": 0,
+  "ratingAverage": 0,
+  "ratingCount": 0,
+  "reviews": []
+},
+{
+  "_id": {
+    "$oid": "690717556335017ca8a5ab57"
+  },
+  "name": "aaaaaaaaa",
+  "category": {
+    "$oid": "68f200000000000000000001"
+  },
+  "description": "aaa",
+  "image": "/uploads/1762072405092-466674324.png",
+  "images": [],
+  "tags": [],
+  "variants": [
+    {
+      "name": "aa",
+      "sku": "s",
+      "price": 500000,
+      "stock": 2,
+      "image": "/uploads/1762072438571-789608471.png",
+      "_id": {
+        "$oid": "690717766335017ca8a5ab6a"
+      }
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-11-02T08:33:25.094Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-02T15:54:38.140Z"
+  },
+  "__v": 3,
+  "price": 0,
+  "ratingAverage": 3,
+  "reviews": [
+    {
+      "name": "aa",
+      "rating": 1,
+      "comment": "a",
+      "_id": {
+        "$oid": "69071d7f774850449f0b8cd2"
+      },
+      "createdAt": {
+        "$date": "2025-11-02T08:59:43.036Z"
+      }
+    },
+    {
+      "name": "a",
+      "rating": 5,
+      "comment": "a",
+      "_id": {
+        "$oid": "69077ebe832c811bdc23c8e5"
+      },
+      "createdAt": {
+        "$date": "2025-11-02T15:54:38.138Z"
+      }
+    }
+  ],
+  "effectivePrice": 500000,
+  "ratingCount": 2
+},
+{
+  "_id": {
+    "$oid": "690a0d7199309bb692b42479"
+  },
+  "name": "Laptop Legion 5",
+  "category": {
+    "$oid": "68f200000000000000000001"
+  },
+  "description": "Laptop hay bị hư pin",
+  "image": "/uploads/1762266481260-277657124.jpg",
+  "images": [],
+  "brand": "Unknown",
+  "price": 0,
+  "effectivePrice": 0,
+  "ratingAverage": 0,
+  "ratingCount": 0,
+  "tags": [],
+  "variants": [],
+  "reviews": [],
+  "createdAt": {
+    "$date": "2025-11-04T14:28:01.267Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-04T14:28:01.267Z"
+  },
+  "__v": 0
+}]

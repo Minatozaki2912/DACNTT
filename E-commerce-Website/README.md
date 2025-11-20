@@ -1,0 +1,23 @@
+# E-commerce-Website
+link : https://github.com/PhuocThuan246/E-commerce-Website
+Xóa local: git reset --hard
+# Tải bản mới: git pull origin main
+- Tạo dự án trong github web
+- Vào thư mục trên máy tính gõ
+		git clone link của trang dự án
+- Kiểm tra xem bạn đã có repo cục bộ chưa
+		git status
+- Nếu đã có repo nhưng chưa đồng bộ code mới
+                //git fetch origin// 
+                git pull origin main
+- Sau đó vào thư mục được tạo sẵn trên laptop
+		git add .
+		git commit -m "name code push"
+		git push
+
+<<<<<<< HEAD
+=======
+
+-- 23:05 - 04/11/2025
+Phúc - cập nhật 3. Product manager
+>>>>>>> 31e7004601a796503a497abeed604f3755f40c51
